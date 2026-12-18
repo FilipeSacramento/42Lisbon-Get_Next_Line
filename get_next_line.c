@@ -40,3 +40,26 @@ char	*get_next_line(int fd)
 	line = read_and_join(fd, line, stash);
 	return (line);
 }
+
+// #include <fcntl.h>
+// #include <stdio.h>
+
+// int	main(void)
+// {
+// 	int		fd;
+// 	char	*line;
+
+// 	fd = open("ex1.txt", O_RDONLY);
+// 	if (fd < 0)
+// 	{
+// 		printf("Error");
+// 		return (1);
+// 	}
+// 	while ((line = get_next_line(fd)) != NULL)
+// 	{
+// 		printf("|%s|", line);
+// 		free(line);
+// 	}
+// 	close(fd);
+// 	return (0);
+// }
